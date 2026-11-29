@@ -1,11 +1,11 @@
 # SQL-University-Course-Management-System
 
-📌 Project Overview
+## 📌 Project Overview
 
 The University Course Management System is a SQL-based database project developed utilizing PostgreSQL. This initiative showcases comprehensive database design, data manipulation, and data retrieval methodologies within a university database schema encompassing students, courses, instructors, enrollments, and departments.
 The primary objective is to gain practical experience with SQL concepts, spanning from foundational CRUD operations to advanced queries incorporating joins, subqueries, aggregate functions, date manipulation, and window functions.
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 - Design and manage a relational database utilizing PostgreSQL.
 - Execute CRUD operations: Create, Read, Update, and Delete.
 - Retrieve and filter records employing SELECT, WHERE, ORDER BY, and LIMIT clauses.
@@ -18,7 +18,7 @@ The primary objective is to gain practical experience with SQL concepts, spannin
 - Implement conditional logic utilizing CASE statements.
 -
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Database: PostgreSQL
 
@@ -26,7 +26,7 @@ Database Operations: DDL, DML, CRUD
 
 SQL Concepts: Joins, subqueries, aggregate functions, date functions, string functions, window functions, and conditional expressions.
 
-📚 Key SQL Concepts Practiced
+## 📚 Key SQL Concepts Practiced
 
 1. CRUD Operations
 2.  Filtering and Sorting
@@ -34,5 +34,5 @@ SQL Concepts: Joins, subqueries, aggregate functions, date functions, string fun
 4.  Joins
 5.  Subqueries
 
-👨‍💻 Author
-Adil Ahamad
+## 👨‍💻 Author
+## Adil Ahamad

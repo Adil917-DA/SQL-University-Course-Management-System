@@ -1,6 +1,6 @@
 # University Course Management System using PostgreSQL
 
-A relational database project demonstrating database design, data manipulation, data retrieval and SQL-based analysis using PostgreSQL.
+University Course Management System using PostgreSQL | Relational Database Design, CRUD Operations, Joins, Subqueries, Aggregate Functions and Window Functions.
 
 ## 📌 Project Overview
 

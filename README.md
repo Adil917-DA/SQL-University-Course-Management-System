@@ -49,13 +49,7 @@ These entities represent the core components of a university management database
 
 ## 🔗 Entity Relationship Diagram (ER Diagram)
 
-The ER diagram illustrates the relationships between the database entities and helps explain the overall relational database structure.
-
-**ER Diagram:**
-
-<!-- Add your ER diagram image here after uploading it to the repository. -->
-
-<!-- Example: ![University Database ER Diagram](01_ER_Diagram/University_ER_Diagram.png) -->
+![University Course Management System ER Diagram](01_ER_Diagram/University_ER_Diagram.png)
 
 ## 📸 Project Screenshots
 

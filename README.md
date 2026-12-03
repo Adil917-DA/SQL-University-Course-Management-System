@@ -53,7 +53,8 @@ These entities represent the core components of a university management database
 
 ## 📸 Project Screenshots
 
-Screenshots can be added here to demonstrate the database structure and execution of SQL queries.
+### 1. Database Schema
+![Database_Schema](02_Screenshots/Database_Schema.png)
 
 ### 1. Database Schema
 

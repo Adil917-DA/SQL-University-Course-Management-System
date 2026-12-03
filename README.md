@@ -1,38 +1,194 @@
-# SQL-University-Course-Management-System
+# University Course Management System using PostgreSQL
+
+A relational database project demonstrating database design, data manipulation, data retrieval and SQL-based analysis using PostgreSQL.
 
 ## 📌 Project Overview
 
-The University Course Management System is a SQL-based database project developed utilizing PostgreSQL. This initiative showcases comprehensive database design, data manipulation, and data retrieval methodologies within a university database schema encompassing students, courses, instructors, enrollments, and departments.
-The primary objective is to gain practical experience with SQL concepts, spanning from foundational CRUD operations to advanced queries incorporating joins, subqueries, aggregate functions, date manipulation, and window functions.
+The **University Course Management System** is a SQL-based database project developed using PostgreSQL. It focuses on managing and retrieving information within a university database environment.
+
+The database covers key university entities, including students, courses, instructors, enrollments and departments.
+
+The project demonstrates practical SQL skills, starting with basic database operations and progressing to more advanced techniques such as joins, subqueries, aggregate functions, date functions, string manipulation and window functions.
 
 ## 🎯 Project Objectives
-- Design and manage a relational database utilizing PostgreSQL.
-- Execute CRUD operations: Create, Read, Update, and Delete.
-- Retrieve and filter records employing SELECT, WHERE, ORDER BY, and LIMIT clauses.
-- Analyze data through aggregate functions combined with GROUP BY.
-- Apply HAVING clauses to filter aggregated results.
-- Extract related information using INNER JOIN and LEFT JOIN.
-- Address analytical challenges leveraging subqueries.
-- Utilize date functions and perform string manipulation.
-- Compute running totals implementing window functions.
-- Implement conditional logic utilizing CASE statements.
--
 
-## 🛠️ Technologies Used
+- Design and manage a relational database using PostgreSQL.
+- Perform CRUD operations (Create, Read, Update and Delete).
+- Retrieve and filter records using SELECT, WHERE, ORDER BY and LIMIT.
+- Analyze records using aggregate functions.
+- Group and filter aggregated results using GROUP BY and HAVING.
+- Retrieve related information using INNER JOIN and LEFT JOIN.
+- Solve data retrieval problems using subqueries.
+- Apply date and string manipulation functions.
+- Calculate running totals using window functions.
+- Implement conditional logic using CASE statements.
+- Understand relationships and constraints within a relational database.
 
-Database: PostgreSQL
+## 🛠️ Tools & Technologies
 
-Database Operations: DDL, DML, CRUD
+| Tool / Technology | Purpose |
+|---|---|
+| PostgreSQL | Relational database management |
+| SQL | Database creation, manipulation and querying |
+| pgAdmin | Database administration and query execution |
+| GitHub | Project documentation and version control |
 
-SQL Concepts: Joins, subqueries, aggregate functions, date functions, string functions, window functions, and conditional expressions.
+## 🗄️ Database Overview
 
-## 📚 Key SQL Concepts Practiced
+The project uses a university database structure containing the following key entities:
 
-1. CRUD Operations
-2.  Filtering and Sorting
-3.  Aggregate Functions
-4.  Joins
-5.  Subqueries
+| Table / Entity | Purpose |
+|---|---|
+| Students | Stores student-related information |
+| Courses | Maintains course information |
+| Instructors | Stores instructor details |
+| Enrollments | Represents student course enrollment information |
+| Departments | Maintains department-related information |
+
+These entities represent the core components of a university management database and provide a foundation for practicing relational database operations.
+
+## 🔗 Entity Relationship Diagram (ER Diagram)
+
+The ER diagram illustrates the relationships between the database entities and helps explain the overall relational database structure.
+
+**ER Diagram:**
+
+<!-- Add your ER diagram image here after uploading it to the repository. -->
+
+<!-- Example: ![University Database ER Diagram](01_ER_Diagram/University_ER_Diagram.png) -->
+
+## 📸 Project Screenshots
+
+Screenshots can be added here to demonstrate the database structure and execution of SQL queries.
+
+### 1. Database Schema
+
+<!-- Add database schema screenshot here. -->
+
+### 2. SQL Query Execution
+
+<!-- Add important SQL query execution screenshots here. -->
+
+### 3. Query Results
+
+<!-- Add screenshots of selected query outputs here. -->
+
+## 📚 SQL Concepts & Techniques Practiced
+
+This project demonstrates practical applications of the following SQL concepts:
+
+| SQL Concept | Techniques / Commands |
+|---|---|
+| Database Operations | CREATE DATABASE, CREATE TABLE |
+| DDL | CREATE, ALTER, DROP |
+| DML | INSERT, UPDATE, DELETE |
+| Data Retrieval | SELECT, DISTINCT |
+| Filtering & Sorting | WHERE, ORDER BY, LIMIT |
+| Aggregate Functions | COUNT(), SUM(), AVG(), MIN(), MAX() |
+| Grouping | GROUP BY, HAVING |
+| Joins | INNER JOIN, LEFT JOIN |
+| Subqueries | Nested queries |
+| Date Functions | Date manipulation and extraction |
+| String Functions | String manipulation and extraction |
+| Conditional Logic | CASE WHEN |
+| Window Functions | Running totals and analytical calculations |
+| CRUD Operations | Create, Read, Update and Delete |
+
+## 📊 Analytical Applications
+
+The database structure and SQL techniques provide opportunities to answer university-related data questions, such as:
+
+1. Retrieve student and course information.
+2. Analyze student enrollment records.
+3. Retrieve course-related information.
+4. Analyze records using aggregate functions.
+5. Group records and filter results using HAVING.
+6. Retrieve related information from multiple tables using joins.
+7. Use subqueries to solve data retrieval problems.
+8. Apply date functions to analyze date-related records.
+9. Perform string manipulation on stored information.
+10. Calculate running totals and other analytical results using window functions.
+
+*Note: These are examples of the types of questions supported by the database and SQL techniques. Refer to the SQL script for the exact assignment questions and their solutions.*
+
+## 📂 Project Structure
+
+The repository can be organized using the following structure:
+
+```text
+SQL-University-Course-Management-System/
+│
+├── README.md
+├── [Your_SQL_File].sql
+│
+├── 01_ER_Diagram/
+│   └── [University_ER_Diagram].png
+│
+└── 02_Screenshots/
+    ├── Database_Schema.png
+    ├── SQL_Query_Execution.png
+    └── Query_Results.png
+```
+
+*Replace the placeholder filenames with the actual filenames in your repository. The folders shown above should be created and populated before relying on these paths.*
+
+## 🚀 How to Run This Project
+
+Follow these steps to execute the project:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Adil917-DA/SQL-University-Course-Management-System.git
+   ```
+
+2. Open PostgreSQL using pgAdmin.
+
+3. Create a new database for the University Course Management System.
+
+4. Open the SQL script in the pgAdmin Query Tool.
+
+5. Execute the SQL statements in the appropriate sequence.
+
+6. Verify the database tables and inserted records.
+
+7. Execute the analytical queries and review the output.
+
+## 💡 Learning Outcomes
+
+Through this project, I have developed practical understanding of:
+
+- Relational database design and management.
+- SQL database creation and manipulation.
+- Data retrieval and filtering.
+- Working with relationships between multiple tables.
+- Applying aggregate functions and joins.
+- Solving data problems using subqueries.
+- Performing date and string manipulation.
+- Applying window functions for analytical calculations.
+
+## 🎓 Skills Demonstrated
+
+- PostgreSQL
+- SQL Query Writing
+- Relational Database Management
+- Database Design Fundamentals
+- Data Manipulation and Retrieval
+- Joins and Subqueries
+- Aggregate Functions
+- Window Functions
+- Analytical Problem Solving
 
 ## 👨‍💻 Author
-## Adil Ahamad
+
+**Adil Ahamad**
+
+Aspiring Data Analyst | PostgreSQL | SQL | Power BI | Excel | Python
+
+GitHub: https://github.com/Adil917-DA
+
+LinkedIn: https://www.linkedin.com/in/adil-ahamad-3a031480
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.

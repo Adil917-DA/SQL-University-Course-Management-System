@@ -10,8 +10,6 @@ The database covers key university entities, including students, courses, instru
 
 The project demonstrates practical SQL skills, starting with basic database operations and progressing to more advanced techniques such as joins, subqueries, aggregate functions, date functions, string manipulation and window functions.
 
-[View SQL Script](University%20Course%20Management%20System_Assignment_1.sql)
-
 ### 📄 SQL Source Code
 
 The complete SQL script containing database creation, table creation, sample data and analytical queries is available below.

@@ -49,7 +49,7 @@ These entities represent the core components of a university management database
 
 ## 🔗 Entity Relationship Diagram (ER Diagram)
 
-![University Course Management System ER Diagram](01_ER_Diagram/University_Course_Management_ER_Diagram.png)
+![University Course Management System ER Diagram](01_ER_Diagram.gitkeep/University_Course_Management_ER_Diagram.png)
 
 ## 📸 Project Screenshots
 

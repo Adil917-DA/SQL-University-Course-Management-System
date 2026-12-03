@@ -63,7 +63,7 @@ These entities represent the core components of a university management database
 ![Table Overview](02_Screenshots/Joins & Filtering.png)
 
 ### 4. Aggregate Analysis
-![Table Overview](02_Screenshots/Aggregate Analysis.png)
+![Joins & Filtering](02_Screenshots/Aggregate Analysis.png)
 
 ### 5. Multiple Table Analysis
 ![Table Overview](02_Screenshots/Multiple Table Analysis.png)

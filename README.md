@@ -57,7 +57,15 @@ Screenshots can be added here to demonstrate the database structure and executio
 
 ### 1. Database Schema
 
-<!-- Add database schema screenshot here. -->
+The database contains five tables:
+
+| Table | Purpose |
+|---|---|
+| `Departments` | Department names that group courses and instructors |
+| `Students` | Student details, birth dates, and university enrollment dates |
+| `Instructors` | Instructor names, emails, salaries, and their departments |
+| `Courses` | Course names, credit values, and the department offering each course |
+| `Enrollments` | Links students to courses, with the date of each enrollment |
 
 ### 2. SQL Query Execution
 

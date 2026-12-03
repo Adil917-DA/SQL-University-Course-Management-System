@@ -57,34 +57,34 @@ These entities represent the core components of a university management database
 ![Database Schema](02_Screenshots/Database_Schema.png)
 
 ### 2. Table Overview
-![Table Overview](02_Screenshots/TableOverview.png)
+![Table Overview](02_Screenshots/Table_Overview.png)
 
 ### 3. Joins & Filtering
-![Joins & Filtering](02_Screenshots/Joins&Filtering.png)
+![Joins & Filtering](02_Screenshots/Joins_Filtering.png)
 
 ### 4. Aggregate Analysis
-![Aggregate Analysis](02_Screenshots/AggregateAnalysis.png)
+![Aggregate Analysis](02_Screenshots/Aggregate_Analysis.png)
 
 ### 5. Multiple Table Analysis
-![Multiple Table Analysis](02_Screenshots/MultipleTableAnalysis.png)
+![Multiple Table Analysis](02_Screenshots/Multiple_Table_Analysis.png)
 
 ### 6. Student-Course Analysis
-![Student-Course Analysis](02_Screenshots/Student-CourseAnalysis.png)
+![Student-Course Analysis](02_Screenshots/Student_Course_Analysis.png)
 
 ### 7. Left Join Analysis
-![Left Join Analysis](02_Screenshots/LeftJoinAnalysis.png)
+![Left Join Analysis](02_Screenshots/Left_Join_Analysis.png)
 
 ### 8. Subquery Analysis
-![Subquery Analysis](02_Screenshots/SubqueryAnalysis.png)
+![Subquery Analysis](02_Screenshots/Subquery_Analysis.png)
 
 ### 9. Advanced SQL Analysis
-![Advanced SQL Analysis](02_Screenshots/AdvancedSQLAnalysis.png)
+![Advanced SQL Analysis](02_Screenshots/Advanced_SQL_Analysis.png)
 
 ### 10. Maximum Salary Analysis
-![Maximum Salary Analysis](02_Screenshots/MaximumSalaryAnalysis.png)
+![Maximum Salary Analysis](02_Screenshots/Maximum_Salary_Analysis.png)
 
 ### 11. Student Category Analysis
-![Student Category Analysis](02_Screenshots/StudentCategoryAnalysis.png)
+![Student Category Analysis](02_Screenshots/Student_Category_Analysis.png)
 
 ### 1. Database Schema
 

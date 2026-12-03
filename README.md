@@ -182,9 +182,9 @@ The database structure and SQL techniques provide opportunities to answer univer
 
 *Note: These are examples of the types of questions supported by the database and SQL techniques. Refer to the SQL script for the exact assignment questions and their solutions.*
 
-## 📂 Project Structure
+## 📁 Project Structure
 
-
+```text
 SQL-University-Course-Management-System/
 │
 ├── README.md
@@ -200,6 +200,7 @@ SQL-University-Course-Management-System/
     ├── Join_Aggregate_Results.png
     ├── Advanced_SQL_Results.png
     └── Date_String_Results.png
+```
 
 
 ## 🚀 How to Run This Project

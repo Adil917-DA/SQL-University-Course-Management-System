@@ -119,7 +119,7 @@ The repository can be organized using the following structure:
 SQL-University-Course-Management-System/
 │
 ├── README.md
-├── [Your_SQL_File].sql
+├── [University Course Management System_Assignment_1.sql
 │
 ├── 01_ER_Diagram/
 │   └── [University_ER_Diagram].png

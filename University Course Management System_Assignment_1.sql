@@ -223,14 +223,14 @@ WHERE EnrollmentID = 99;
    PART 4: QUERIES
    ===================================================================== */
 
--- Q2. Retrieve students who enrolled after 2022.
+-- Q1. Retrieve students who enrolled after 2022.
 SELECT StudentID, FirstName, LastName, EnrollmentDate
 FROM Students
 WHERE EnrollmentDate >= '2023-01-01'
 ORDER BY EnrollmentDate, StudentID;
 
 
--- Q3. Retrieve courses offered by the Mathematics department (limit 5).
+-- Q2. Retrieve courses offered by the Mathematics department (limit 5).
 SELECT d.DepartmentName, c.CourseName
 FROM Courses c
 JOIN Departments d ON c.DepartmentID = d.DepartmentID
@@ -239,7 +239,7 @@ ORDER BY c.CourseName
 LIMIT 5;
 
 
--- Q4. Number of students per course, only courses with more than 5 students.
+-- Q3. Number of students per course, only courses with more than 5 students.
 SELECT c.CourseName,
        COUNT(DISTINCT e.StudentID) AS No_of_Students
 FROM Courses c
@@ -249,7 +249,7 @@ HAVING COUNT(DISTINCT e.StudentID) > 5
 ORDER BY No_of_Students DESC;
 
 
--- Q5. Students enrolled in BOTH 'Introduction to SQL' AND 'Data Structures'.
+-- Q4. Students enrolled in BOTH 'Introduction to SQL' AND 'Data Structures'.
 SELECT s.StudentID, s.FirstName, s.LastName
 FROM Students s
 JOIN Enrollments e ON s.StudentID = e.StudentID
@@ -260,7 +260,7 @@ HAVING COUNT(DISTINCT c.CourseName) = 2
 ORDER BY s.StudentID;
 
 
--- Q6. Students enrolled in EITHER 'Introduction to SQL' OR 'Data Structures'.
+-- Q5. Students enrolled in EITHER 'Introduction to SQL' OR 'Data Structures'.
 SELECT DISTINCT s.StudentID, s.FirstName, s.LastName
 FROM Students s
 JOIN Enrollments e ON s.StudentID = e.StudentID
@@ -269,19 +269,19 @@ WHERE c.CourseName IN ('Introduction to SQL', 'Data Structures')
 ORDER BY s.StudentID;
 
 
--- Q7. Average number of credits across all courses.
+-- Q6. Average number of credits across all courses.
 SELECT ROUND(AVG(Credits), 2) AS Avg_Credits
 FROM Courses;
 
 
--- Q8. Maximum instructor salary in the Computer Science department.
+-- Q7. Maximum instructor salary in the Computer Science department.
 SELECT MAX(i.Salary) AS Max_Salary
 FROM Instructors i
 JOIN Departments d ON i.DepartmentID = d.DepartmentID
 WHERE d.DepartmentName = 'Computer Science';
 
 
--- Q9. Number of students enrolled in each department.
+-- Q8. Number of students enrolled in each department.
 --     (LEFT JOINs keep departments that have no enrolments.)
 SELECT d.DepartmentID,
        d.DepartmentName,
@@ -293,7 +293,7 @@ GROUP BY d.DepartmentID, d.DepartmentName
 ORDER BY d.DepartmentID;
 
 
--- Q10. INNER JOIN: students and their corresponding courses.
+-- Q9. INNER JOIN: students and their corresponding courses.
 SELECT s.FirstName, s.LastName, c.CourseName
 FROM Students s
 INNER JOIN Enrollments e ON s.StudentID = e.StudentID
@@ -301,7 +301,7 @@ INNER JOIN Courses c     ON e.CourseID  = c.CourseID
 ORDER BY s.FirstName, s.LastName, c.CourseName;
 
 
--- Q11. LEFT JOIN: all students and their courses, if any
+-- Q10. LEFT JOIN: all students and their courses, if any
 --      (Neha Joshi appears with a NULL course).
 SELECT s.FirstName, s.LastName, c.CourseName
 FROM Students s
@@ -310,7 +310,7 @@ LEFT JOIN Courses c     ON e.CourseID  = c.CourseID
 ORDER BY s.FirstName, s.LastName, c.CourseName;
 
 
--- Q12. Subquery: students enrolled in courses that have more than 10 students.
+-- Q11. Subquery: students enrolled in courses that have more than 10 students.
 SELECT DISTINCT s.FirstName, s.LastName
 FROM Students s
 WHERE s.StudentID IN (
@@ -326,21 +326,21 @@ WHERE s.StudentID IN (
 ORDER BY s.FirstName, s.LastName;
 
 
--- Q13. Extract the year from each student's EnrollmentDate.
+-- Q12. Extract the year from each student's EnrollmentDate.
 SELECT StudentID, FirstName, LastName,
        EXTRACT(YEAR FROM EnrollmentDate) AS Enrollment_Year
 FROM Students
 ORDER BY Enrollment_Year, StudentID;
 
 
--- Q14. Concatenate the instructor's first and last name.
+-- Q13. Concatenate the instructor's first and last name.
 SELECT InstructorID,
        CONCAT(FirstName, ' ', LastName) AS FullName
 FROM Instructors
 ORDER BY InstructorID;
 
 
--- Q15. Running total of enrolments (overall, and within each course).
+-- Q14. Running total of enrolments (overall, and within each course).
 SELECT EnrollmentID,
        StudentID,
        CourseID,
@@ -350,7 +350,7 @@ FROM Enrollments
 ORDER BY EnrollmentID;
 
 
--- Q16. Label students 'Senior' (enrolled more than 4 years ago) or 'Junior'.
+-- Q15. Label students 'Senior' (enrolled more than 4 years ago) or 'Junior'.
 SELECT StudentID,
        FirstName,
        LastName,
